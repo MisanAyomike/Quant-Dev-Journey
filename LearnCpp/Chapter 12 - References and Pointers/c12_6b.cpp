@@ -21,4 +21,4 @@ int main()
     std::cout << isSmall(S) << '\n'; // false
 
     return 0;
-}
+}   
